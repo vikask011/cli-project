@@ -1,5 +1,5 @@
 import React from "react";
-import drAnupriya from "../assets/dr-Anupriya.jpg";
+import drAnupriya from "../assets/Dr-Anupriya.jpg";
 
 const AboutUs = () => {
   return (
