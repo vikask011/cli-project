@@ -23,18 +23,28 @@ const BottomBanner = () => {
         </div>
 
         {/* Right Images with new staggered layout */}
-<div className="md:w-1/2 relative h-96 flex md:block items-center justify-center gap-4">
+{/* Right Images with responsive layout */}
+<div className="md:w-1/2 relative h-96 flex items-center justify-center gap-4">
+  {/* Mobile: show only one image */}
   <img
     src={bannerImg2}
     alt="A professional dentist helping a patient, symbolizing expert care."
-    className="w-5/6 md:absolute md:top-0 md:left-1/2 md:transform md:-translate-x-full md:w-[calc(50%-1rem)] rounded-2xl shadow-xl object-cover h-48 md:h-2/3 transition duration-300 hover:scale-105"
+    className="w-5/6 rounded-2xl shadow-xl object-cover h-48 md:hidden transition duration-300 hover:scale-105"
+  />
+
+  {/* Desktop: show staggered images */}
+  <img
+    src={bannerImg2}
+    alt="A professional dentist helping a patient, symbolizing expert care."
+    className="hidden md:block md:absolute md:top-0 md:left-1/2 md:transform md:-translate-x-full md:w-[calc(50%-1rem)] rounded-2xl shadow-xl object-cover h-2/3 transition duration-300 hover:scale-105"
   />
   <img
     src={bannerImg3}
     alt="A clean, modern dental clinic room, symbolizing a welcoming environment."
-    className="w-5/6 md:absolute md:bottom-0 md:right-1/2 md:transform md:translate-x-full md:w-[calc(50%-1rem)] rounded-2xl shadow-xl object-cover h-48 md:h-2/3 transition duration-300 hover:scale-105"
+    className="hidden md:block md:absolute md:bottom-0 md:right-1/2 md:transform md:translate-x-full md:w-[calc(50%-1rem)] rounded-2xl shadow-xl object-cover h-2/3 transition duration-300 hover:scale-105"
   />
 </div>
+
 
       </div>
     </section>
